@@ -41,7 +41,8 @@ namespace MeetingApp.Controllers
         [HttpGet]
         public IActionResult Details(int id)
         {
-            return View(Repository.GetById(id));
+            var user = Repository.GetById(id);
+            return user == null ? NotFound() : View(user);
         }
 
 

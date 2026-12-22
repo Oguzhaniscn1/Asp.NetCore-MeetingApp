@@ -21,7 +21,7 @@ namespace MeetingApp.Controllers
             var meetinginfo = new MeetingInfo() 
             { 
             Id = 1,
-            Location="istabul,kongre merkezi",
+            Location="İstanbul, Kongre Merkezi",
             Date = new DateTime(2024,01,20,20,0,0),
             NumberOfPeople = usercount
             };
